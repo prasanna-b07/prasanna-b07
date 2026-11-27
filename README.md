@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi, I'm Prasanna! 👋
 
-<!--
-**prasanna-b07/prasanna-b07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Data Analyst | Python | SQL | Excel | Power BI
 
-Here are some ideas to get you started:
+I'm an aspiring Data Analyst interested in transforming raw data into meaningful insights and supporting data-driven business decisions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy exploring datasets, identifying patterns, analysing business performance, and communicating findings through clear visualisations and reports.
+
+### 🛠️ Technical Skills
+
+- **Programming & Analysis:** Python, Pandas, NumPy
+- **Database & Querying:** SQL, PostgreSQL
+- **Data Visualisation:** Power BI, Matplotlib, Seaborn
+- **Tools:** Microsoft Excel, Jupyter Notebook, VS Code, Git, GitHub
+
+### 📊 Featured Projects
+
+**Retail Sales Performance Analysis**
+
+An end-to-end retail analytics internship portfolio project involving data cleaning, exploratory data analysis, PostgreSQL, SQL business analysis, and a Power BI dashboard.
+
+**Tools:** Python, Pandas, PostgreSQL, SQL, Power BI
+
+[View Project](https://github.com/prasanna-b07/retail-sales-performance-analysis)
+
+### 🎯 Career Interests
+
+- Data Analytics and Business Intelligence
+- Exploratory Data Analysis
+- Business Performance Analysis
+- Data Visualisation and Reporting
+
+### 📫 Connect With Me
+
+- GitHub: [@prasanna-b07](https://github.com/prasanna-b07)
+
+---
+
+*Learning continuously. Analysing thoughtfully. Turning data into insights.*
